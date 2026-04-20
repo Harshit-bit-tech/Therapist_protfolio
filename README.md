@@ -1,5 +1,5 @@
 ====================================================
-  THERAPIST PORTFOLIO TEMPLATE â€” README
+  THERAPIST PORTFOLIO TEMPLATE ” README
   Version 1.0 | HTML/CSS/JS
 ====================================================
 
