@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dr. Sarah Malone — Therapist & Psychologist</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Dr. Sarah Malone</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">Process</a></li>
+        <li><a href="#testimonials">Stories</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact" class="nav-cta">Book a Session</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shape"></div>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-eyebrow">Licensed Psychologist · NYC</span>
+        <h1 class="hero-title">A safe space<br/><em>to heal &amp; grow</em></h1>
+        <p class="hero-desc">I help individuals and couples navigate anxiety, burnout, and life transitions — with warmth, evidence-based care, and genuine compassion.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book a Free Consultation</a>
+          <a href="#about" class="btn btn-ghost">Learn About My Approach</a>
+        </div>
+        <div class="hero-badges">
+          <div class="badge"><span class="badge-num">12+</span><span class="badge-label">Years Experience</span></div>
+          <div class="badge-divider"></div>
+          <div class="badge"><span class="badge-num">800+</span><span class="badge-label">Clients Helped</span></div>
+          <div class="badge-divider"></div>
+          <div class="badge"><span class="badge-num">100%</span><span class="badge-label">Confidential</span></div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-img-wrap">
+          <div class="hero-img-placeholder">
+            <!-- Replace with: <img src="your-photo.jpg" alt="Dr. Sarah Malone"> -->
+            <div class="placeholder-content">
+              <div class="placeholder-icon">✦</div>
+              <p>Your Photo Here</p>
+              <span>Replace with your professional headshot</span>
+            </div>
+          </div>
+          <div class="hero-img-tag">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Verified Therapist
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-tag">About Me</div>
+          <h2 class="section-title">Therapy rooted in<br/><em>real connection</em></h2>
+          <p class="about-text">I believe healing begins when you feel truly heard. My practice blends Cognitive Behavioral Therapy (CBT), mindfulness-based approaches, and attachment theory — always adapted to who you are, not a textbook.</p>
+          <p class="about-text">Before opening my private practice, I spent 8 years working in clinical settings with diverse populations. Today, I work with adults navigating anxiety, depression, relationship challenges, and major life changes.</p>
+          <div class="credentials">
+            <div class="credential">
+              <div class="credential-icon">🎓</div>
+              <div>
+                <strong>Ph.D. in Clinical Psychology</strong>
+                <span>Columbia University, 2012</span>
+              </div>
+            </div>
+            <div class="credential">
+              <div class="credential-icon">📋</div>
+              <div>
+                <strong>Licensed Psychologist</strong>
+                <span>New York State License #12345</span>
+              </div>
+            </div>
+            <div class="credential">
+              <div class="credential-icon">🏛️</div>
+              <div>
+                <strong>Member, APA</strong>
+                <span>American Psychological Association</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+              <div class="placeholder-content">
+                <div class="placeholder-icon">✦</div>
+                <p>Office / Lifestyle Photo</p>
+                <span>Replace with a warm, welcoming image</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-quote">
+            <blockquote>"You don't have to have it all figured out. You just need one brave step."</blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Services</div>
+        <h2 class="section-title">How I can help <em>you</em></h2>
+        <p class="section-sub">Every session is tailored to your unique needs. Here's where I specialize.</p>
+      </div>
+      <div class="services-grid">
+
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon">◎</div>
+          <h3>Individual Therapy</h3>
+          <p>One-on-one sessions in a safe, confidential space to work through anxiety, depression, trauma, burnout, grief, and more.</p>
+          <ul class="service-list">
+            <li>Anxiety & Stress Management</li>
+            <li>Depression & Mood Disorders</li>
+            <li>Trauma & PTSD</li>
+            <li>Life Transitions</li>
+          </ul>
+          <div class="service-footer">
+            <span class="service-duration">50 min sessions</span>
+            <a href="#contact" class="service-link">Learn more →</a>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card service-card--featured">
+          <div class="service-badge">Most Popular</div>
+          <div class="service-icon">⟡</div>
+          <h3>Couples Therapy</h3>
+          <p>Rebuild communication, deepen intimacy, and navigate conflict together. Healthy relationships take intentional work.</p>
+          <ul class="service-list">
+            <li>Communication Breakdown</li>
+            <li>Trust & Infidelity Recovery</li>
+            <li>Premarital Counseling</li>
+            <li>Intimacy Issues</li>
+          </ul>
+          <div class="service-footer">
+            <span class="service-duration">75 min sessions</span>
+            <a href="#contact" class="service-link">Learn more →</a>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon">△</div>
+          <h3>Teen & Adolescent</h3>
+          <p>Specialized support for teenagers facing academic pressure, identity, social anxiety, family conflict, and self-esteem.</p>
+          <ul class="service-list">
+            <li>Academic Stress & Burnout</li>
+            <li>Social Anxiety</li>
+            <li>Family Conflict</li>
+            <li>Identity & Self-Esteem</li>
+          </ul>
+          <div class="service-footer">
+            <span class="service-duration">50 min sessions</span>
+            <a href="#contact" class="service-link">Learn more →</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="services-note">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        Sessions available in-person (NYC) and via secure video. Most insurance plans accepted.
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="process section" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">The Process</div>
+        <h2 class="section-title">Getting started is<br/><em>simpler than you think</em></h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Free 20-Min Consultation</h3>
+            <p>We start with a no-pressure call to see if we're a good fit. You can ask anything, share what's going on, and decide with no obligation.</p>
+          </div>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Your First Session</h3>
+            <p>We dive deeper into your story, goals, and what you want to change. I create a personalized care plan that actually fits your life.</p>
+          </div>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Ongoing Growth</h3>
+            <p>We meet regularly — weekly or biweekly — and you start to notice real shifts in how you think, feel, and relate to the world.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Client Stories</div>
+        <h2 class="section-title">Healing that <em>speaks for itself</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"After years of anxiety ruling my life, Dr. Malone helped me understand what was driving it. I finally feel in control. It changed everything for me."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <strong>Anonymous</strong>
+              <span>Individual Therapy Client</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--accent">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"My husband and I were on the brink of separation. Six months of couples therapy with Dr. Malone gave us a completely new language for our relationship."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div>
+              <strong>M & J</strong>
+              <span>Couples Therapy Clients</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"I was skeptical about therapy for teens. But watching my daughter open up and gain real confidence — I'm so grateful we found Dr. Malone."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">P</div>
+            <div>
+              <strong>Parent of Teen Client</strong>
+              <span>Adolescent Therapy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <div class="faq-inner">
+        <div class="faq-left">
+          <div class="section-tag">FAQ</div>
+          <h2 class="section-title">Questions you<br/><em>might have</em></h2>
+          <p class="faq-sub">Still unsure? The free consultation call is zero pressure — just a conversation.</p>
+          <a href="#contact" class="btn btn-primary">Book Free Call</a>
+        </div>
+        <div class="faq-right">
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Do you accept insurance?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. I accept Aetna, Blue Cross Blue Shield, Cigna, and United Healthcare. I can also provide a superbill for out-of-network reimbursement.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              How long does therapy take?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>It varies by person and goal. Some clients feel significant improvement in 8–12 sessions. Others prefer ongoing monthly check-ins. We'll discuss what makes sense for you.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Do you offer online/virtual sessions?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes — all sessions are available via secure HIPAA-compliant video. Many clients prefer this for flexibility. In-person sessions are available at my NYC office.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Is everything confidential?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Absolutely. Everything you share stays between us. Confidentiality is protected by law, with only very narrow legal exceptions (imminent danger situations).</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              What's your cancellation policy?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>I ask for 24 hours notice to cancel or reschedule. Late cancellations may be charged a partial session fee. Life happens — I'm always understanding.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <div class="section-tag">Get In Touch</div>
+          <h2 class="section-title">Ready to take<br/><em>the first step?</em></h2>
+          <p class="contact-desc">Your free 20-minute consultation is just a message away. No commitment, no pressure — just an honest conversation.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="detail-icon">📍</div>
+              <div>
+                <strong>Office</strong>
+                <span>123 Park Avenue, Suite 400<br/>New York, NY 10017</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="detail-icon">📞</div>
+              <div>
+                <strong>Phone</strong>
+                <span>(212) 555-0147</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="detail-icon">📧</div>
+              <div>
+                <strong>Email</strong>
+                <span>hello@drsarahmalone.com</span>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="detail-icon">🕐</div>
+              <div>
+                <strong>Hours</strong>
+                <span>Mon–Fri: 9am – 7pm<br/>Sat: 10am – 2pm</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Your name" required/>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="your@email.com" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service">
+                <option value="">Select a service...</option>
+                <option>Individual Therapy</option>
+                <option>Couples Therapy</option>
+                <option>Teen & Adolescent Therapy</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">What brings you here?</label>
+              <textarea id="message" rows="4" placeholder="Share as much or as little as you'd like..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message & Book Free Call</button>
+            <p class="form-note">🔒 100% confidential. I respond within 24 hours.</p>
+          </form>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <div class="success-icon">✓</div>
+            <h3>Message Received!</h3>
+            <p>Thank you for reaching out. I'll be in touch within 24 hours to schedule your free consultation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">Dr. Sarah Malone</div>
+          <p>Licensed Psychologist · NYC<br/>Helping you find your way back to yourself.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <strong>Navigate</strong>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#how-it-works">Process</a>
+            <a href="#testimonials">Stories</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <div class="footer-col">
+            <strong>Contact</strong>
+            <a href="tel:2125550147">(212) 555-0147</a>
+            <a href="mailto:hello@drsarahmalone.com">hello@drsarahmalone.com</a>
+            <a href="#contact">Book a Session</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Dr. Sarah Malone, Ph.D. All rights reserved.</span>
+        <span>License #12345 · New York State</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
